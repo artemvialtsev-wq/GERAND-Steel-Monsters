@@ -1,1 +1,18 @@
-
+{
+  "background_color": "#000000",
+  "dir": "ltr",
+  "display": "fullscreen",
+  "name": "GERAND: Steel Monsters",
+  "orientation": "landscape",
+  "scope": "/GERAND-Steel-Monsters/",
+  "short_name": "Steel Monsters",
+  "start_url": "/GERAND-Steel-Monsters/",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "boss_pz44.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
